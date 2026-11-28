@@ -246,7 +246,7 @@ export function HomeScreen({
         </p>
 
         <a
-          href="https://dibujayadivina-production.up.railway.app"
+          href="https://dibujayadivina.up.railway.app"
           target="_blank"
           rel="noopener"
           data-testid="sibling-game-link"

@@ -19,7 +19,7 @@ Abre <http://localhost:8080>. Comprobaciones rápidas: `curl localhost:8080/heal
 
 ## Railway
 
-El juego está publicado en Railway: <https://bachillerato-production.up.railway.app>. Estos son los pasos con que se armó.
+El juego está publicado en Railway: <https://bachillerato.up.railway.app>. Estos son los pasos con que se armó.
 
 ### Primer despliegue (una vez, a mano)
 
