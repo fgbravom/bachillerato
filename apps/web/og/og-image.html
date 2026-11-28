@@ -1,0 +1,135 @@
+<!doctype html>
+<!--
+  Fuente de public/og-image.png (vista previa al compartir el enlace en WhatsApp, redes, etc.).
+  Para regenerarla: abre este archivo con un navegador a 1200x630 y captura la pantalla.
+-->
+<html lang="es-CL">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      html,
+      body {
+        width: 1200px;
+        height: 630px;
+      }
+      body {
+        font-family: 'Nunito', 'Segoe UI', system-ui, Arial, sans-serif;
+        color: #1d2b4a;
+        background-color: #fff6e3;
+        background-image: repeating-linear-gradient(
+          to bottom,
+          transparent 0 51px,
+          #cfe0ee 51px 53px
+        );
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 64px;
+        padding-left: 60px;
+        position: relative;
+        overflow: hidden;
+      }
+      body::before {
+        content: '';
+        position: absolute;
+        left: 96px;
+        top: 0;
+        bottom: 0;
+        width: 3px;
+        background: #f3a0b0;
+      }
+      .badge {
+        position: relative;
+        width: 220px;
+        height: 220px;
+        flex: none;
+        transform: rotate(-6deg);
+        border: 8px solid #1d2b4a;
+        border-radius: 56px;
+        background: #ffc83d;
+        box-shadow: 12px 12px 0 #1d2b4a;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .b {
+        position: absolute;
+        right: -40px;
+        bottom: -40px;
+        width: 112px;
+        height: 112px;
+        transform: rotate(18deg);
+        border: 8px solid #1d2b4a;
+        border-radius: 28px;
+        background: #c8203f;
+        color: #fff;
+        font-size: 64px;
+        font-weight: 900;
+        box-shadow: 8px 8px 0 #1d2b4a;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      h1 {
+        font-size: 112px;
+        font-weight: 900;
+        letter-spacing: -3px;
+        line-height: 1;
+      }
+      h1 span {
+        color: #c8203f;
+      }
+      p {
+        margin-top: 20px;
+        font-size: 38px;
+        font-weight: 800;
+        color: #4a5875;
+      }
+      .chips {
+        margin-top: 36px;
+        display: flex;
+        gap: 16px;
+      }
+      .chip {
+        border: 5px solid #1d2b4a;
+        border-radius: 18px;
+        padding: 8px 22px;
+        font-size: 30px;
+        font-weight: 900;
+        box-shadow: 5px 5px 0 #1d2b4a;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="badge">
+      <svg
+        width="130"
+        height="130"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="#1d2b4a"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <rect x="5" y="4.5" width="14" height="16" rx="2" />
+        <path d="M9 2.5v4M12 2.5v4M15 2.5v4M8.5 11h7M8.5 14.5h7M8.5 18h4" />
+      </svg>
+      <div class="b">B</div>
+    </div>
+    <div>
+      <h1>Bachi<span>llerato</span></h1>
+      <p>Una palabra por categoría. ¡Y STOP!</p>
+      <div class="chips">
+        <span class="chip" style="background: #d8f3e2">Nombre</span>
+        <span class="chip" style="background: #d9eef5">País</span>
+        <span class="chip" style="background: #fde1e6">Animal</span>
+        <span class="chip" style="background: #fff0bd">Fruta</span>
+      </div>
+    </div>
+  </body>
+</html>
