@@ -1,9 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- Favicon: el sticker amarillo del logo, sin giro ni insignia para que se lea a 16 px. -->
-  <rect x="8" y="8" width="52" height="52" rx="14" fill="#1d2b4a" />
-  <rect x="4" y="4" width="52" height="52" rx="14" fill="#ffc83d" stroke="#1d2b4a" stroke-width="4" />
-  <g transform="translate(12 12) scale(1.5)" fill="none" stroke="#1d2b4a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="5" y="4.5" width="14" height="16" rx="2" />
-    <path d="M9 2.5v4M12 2.5v4M15 2.5v4M8.5 11h7M8.5 14.5h7M8.5 18h4" />
+  <!-- Favicon: el logo del sitio (sticker con libreta + insignia "B"), con trazos gruesos para tamaños chicos. -->
+  <g transform="rotate(-6 26 26)">
+    <rect x="6" y="6" width="44" height="44" rx="12" fill="#1d2b4a" />
+    <rect x="3" y="3" width="44" height="44" rx="12" fill="#ffc83d" stroke="#1d2b4a" stroke-width="3.5" />
+    <g transform="translate(9.4 9) scale(1.3)" fill="none" stroke="#1d2b4a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="5" y="4.5" width="14" height="16" rx="2" />
+      <path d="M9 2.5v4M12 2.5v4M15 2.5v4M8.5 11h7M8.5 14.5h7M8.5 18h4" />
+    </g>
+  </g>
+  <g transform="rotate(12 47 47)">
+    <rect x="36" y="36" width="25" height="25" rx="7" fill="#1d2b4a" />
+    <rect x="34" y="34" width="25" height="25" rx="7" fill="#c8203f" stroke="#1d2b4a" stroke-width="3" />
+    <text x="46.5" y="47" text-anchor="middle" dominant-baseline="central" fill="#fff" font-family="'Segoe UI', system-ui, Arial, sans-serif" font-weight="900" font-size="19">B</text>
   </g>
 </svg>
